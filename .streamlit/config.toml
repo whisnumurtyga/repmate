@@ -1,0 +1,19 @@
+[theme]
+base = "dark"
+primaryColor = "#A3E635"
+backgroundColor = "#111318"
+secondaryBackgroundColor = "#20242C"
+textColor = "#F7F8FA"
+linkColor = "#A3E635"
+borderColor = "#343A46"
+baseRadius = "0.65rem"
+buttonRadius = "0.65rem"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "3rem"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

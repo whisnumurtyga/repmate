@@ -1,0 +1,757 @@
+{
+  "push": {
+    "name": "Push Day V1",
+    "target_muscles": [
+      "Chest",
+      "Shoulders",
+      "Triceps"
+    ],
+    "duration_minutes": 60,
+    "exercises": [
+      {
+        "id": "pec-deck-fly",
+        "order": 1,
+        "name": "Pec Deck Fly",
+        "equipment": "Pec Deck / Rear Delt Machine",
+        "target_muscles": [
+          "Chest"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Atur posisi dudukan agar pegangan sedikit di bawah tinggi dada."
+        ],
+        "instructions": [
+          "Sandarkan punggung pada bantalan.",
+          "Gerakkan kedua lengan seperti sedang memeluk."
+        ],
+        "technique_notes": [
+          "Jaga lengan hampir lurus dengan siku sedikit menekuk.",
+          "Tambah beban pada setiap set."
+        ],
+        "reference_url": "https://en.wikipedia.org/wiki/Fly_(exercise)#Chest_fly",
+        "image_path": "pec-deck-fly.webp",
+        "image_source": {
+          "author": "Bryl Lim (Workout Guide)",
+          "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/pec-deck",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "reverse-pec-deck",
+        "order": 2,
+        "name": "Reverse Pec Deck",
+        "equipment": "Pec Deck / Rear Delt Machine",
+        "target_muscles": [
+          "Rear Deltoids",
+          "Upper Back"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Atur mesin ke konfigurasi rear delt.",
+          "Duduk menghadap mesin dengan dada menempel pada bantalan depan.",
+          "Atur tinggi dudukan agar pegangan sejajar dengan bahu."
+        ],
+        "instructions": [
+          "Buka lengan ke samping dan ke belakang dengan gerakan terkontrol."
+        ],
+        "technique_notes": [
+          "Tambah beban pada setiap set."
+        ],
+        "reference_url": "https://en.wikipedia.org/wiki/Fly_(exercise)#Inverted_fly",
+        "image_path": "reverse-pec-deck.webp",
+        "image_source": {
+          "author": "Bryl Lim (Workout Guide)",
+          "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/reverse-pec-deck",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "machine-chest-press",
+        "order": 3,
+        "name": "Machine Chest Press",
+        "equipment": "Adjustable Chest / Shoulder Press Machine",
+        "target_muscles": [
+          "Chest",
+          "Anterior Deltoids",
+          "Triceps"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Miringkan dudukan atau sandaran ke belakang.",
+          "Atur pegangan mesin ke posisi rendah dan sejajarkan dengan dada."
+        ],
+        "instructions": [
+          "Dorong ke depan mengikuti jalur gerak mesin."
+        ],
+        "technique_notes": [
+          "Tambah beban pada setiap set."
+        ],
+        "reference_url": "https://exrx.net/WeightExercises/PectoralSternal/LVChestPress",
+        "image_path": "machine-chest-press.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0066",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "shoulder-press-front-raise",
+        "order": 4,
+        "name": "Shoulder Press + Front Raise",
+        "method": "Superset",
+        "sets": 3,
+        "technique_notes": [
+          "Lakukan gerakan A lalu langsung gerakan B. Istirahat setelah keduanya selesai."
+        ],
+        "sub_exercises": [
+          {
+            "name": "Machine Shoulder Press",
+            "equipment": "Adjustable Chest / Shoulder Press Machine",
+            "target_muscles": [
+              "Shoulders",
+              "Triceps"
+            ],
+            "reps": [
+              12,
+              8,
+              6
+            ],
+            "setup_notes": [
+              "Atur dudukan lebih tegak atau lebih tinggi.",
+              "Pindahkan pegangan ke posisi shoulder press."
+            ],
+            "instructions": [
+              "Tambah beban pada setiap set."
+            ],
+            "reference_url": "https://exrx.net/WeightExercises/DeltoidAnterior/LVShoulderPress",
+            "image_path": "machine-shoulder-press.webp",
+            "image_source": {
+              "author": "Bryl Lim (Workout Guide)",
+              "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/machine-shoulder-press",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          },
+          {
+            "name": "Dumbbell Front Raise",
+            "equipment": "Dumbbells",
+            "target_muscles": [
+              "Anterior Deltoids"
+            ],
+            "reps": null,
+            "instructions": [
+              "Angkat dumbbell ke depan hingga kira-kira setinggi bahu.",
+              "Jaga lengan hampir lurus."
+            ],
+            "reference_url": "https://en.wikipedia.org/wiki/Front_raise",
+            "image_path": "dumbbell-front-raise.webp",
+            "image_source": {
+              "author": "Everkinetic / Greg Priday",
+              "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0033",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "dumbbell-lateral-raise",
+        "order": 5,
+        "name": "Dumbbell Lateral Raise",
+        "equipment": "Dumbbells",
+        "target_muscles": [
+          "Lateral Deltoids"
+        ],
+        "method": "Drop Set",
+        "sets": 3,
+        "drop_set_stages": [
+          {
+            "weight_kg": 4,
+            "reps": "6–12"
+          },
+          {
+            "weight_kg": 2.5,
+            "reps": "6–12"
+          },
+          {
+            "weight_kg": 2,
+            "reps": "6–12"
+          }
+        ],
+        "instructions": [
+          "Angkat dumbbell ke samping.",
+          "Jaga siku sedikit menekuk.",
+          "Hindari mengayun tubuh secara berlebihan.",
+          "Turunkan dumbbell secara terkontrol."
+        ],
+        "technique_notes": [
+          "Lakukan ketiga tahap berturut-turut tanpa istirahat. Satu rangkaian lengkap dihitung sebagai satu set."
+        ],
+        "reference_url": "https://en.wikipedia.org/wiki/Fly_(exercise)#Lateral_raise",
+        "image_path": "dumbbell-lateral-raise.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0018",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "triceps-pushdown",
+        "order": 6,
+        "name": "Triceps Pushdown",
+        "equipment": "Cable Machine",
+        "target_muscles": [
+          "Triceps"
+        ],
+        "method": "Superset",
+        "sets": 3,
+        "technique_notes": [
+          "Selesaikan kedua gerakan sebelum beristirahat."
+        ],
+        "sub_exercises": [
+          {
+            "name": "Weighted Triceps Pushdown",
+            "reps": null,
+            "weight_kg": 12,
+            "setup_notes": [
+              "Lakukan gerakan dengan punggung bersandar pada mesin."
+            ],
+            "instructions": [
+              "Jaga siku dekat dengan tubuh.",
+              "Pusatkan gerakan pada sendi siku."
+            ],
+            "reference_url": "https://en.wikipedia.org/wiki/Pushdown_(exercise)",
+            "image_path": "weighted-triceps-pushdown.webp",
+            "image_source": {
+              "author": "Everkinetic / Greg Priday",
+              "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0205",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "image_note": "Gambar menunjukkan jalur kabel. Ikuti panduan posisi punggung pada program ini."
+          },
+          {
+            "name": "Unweighted movement",
+            "reps": null,
+            "weight_kg": 0,
+            "pending_definition": true
+          }
+        ]
+      }
+    ]
+  },
+  "pull": {
+    "name": "Pull Day V1",
+    "target_muscles": [
+      "Back",
+      "Traps",
+      "Biceps"
+    ],
+    "duration_minutes": 60,
+    "exercises": [
+      {
+        "id": "lat-pulldown",
+        "order": 1,
+        "name": "Lat Pulldown",
+        "equipment": "Cable Machine with Lat Pulldown Bar",
+        "target_muscles": [
+          "Lats",
+          "Upper Back",
+          "Biceps"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Pegang bar sedikit lebih lebar dari bahu.",
+          "Kunci paha di bawah bantalan penahan."
+        ],
+        "instructions": [
+          "Jaga dada tetap terangkat.",
+          "Tarik bar ke arah dada atas.",
+          "Kembalikan bar secara perlahan."
+        ],
+        "technique_notes": [
+          "Tambah beban pada setiap set."
+        ],
+        "reference_url": "https://en.wikipedia.org/wiki/Pulldown_exercise",
+        "image_path": "lat-pulldown.webp",
+        "image_source": {
+          "author": "Bryl Lim (Workout Guide)",
+          "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/wide-grip-lat-pulldown",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "seated-cable-row",
+        "order": 2,
+        "name": "Seated Cable Row",
+        "equipment": "Seated Cable Row Station, V-bar",
+        "target_muscles": [
+          "Mid Back",
+          "Lats",
+          "Rhomboids"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Letakkan kaki pada pijakan dan tekuk lutut sedikit."
+        ],
+        "instructions": [
+          "Jaga posisi punggung netral.",
+          "Tarik pegangan ke arah pusar.",
+          "Jaga siku tetap dekat dengan tubuh."
+        ],
+        "technique_notes": [
+          "Hindari gerakan badan yang berlebihan."
+        ],
+        "reference_url": "https://exrx.net/WeightExercises/BackGeneral/CBSeatedRow",
+        "image_path": "seated-cable-row.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0025",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "pulldown-shrugs",
+        "order": 3,
+        "name": "Straight Arm Pulldown + Dumbbell Shrugs",
+        "method": "Superset",
+        "sets": 3,
+        "technique_notes": [
+          "Lakukan kedua gerakan berturut-turut sebelum beristirahat."
+        ],
+        "sub_exercises": [
+          {
+            "name": "Straight Arm Pulldown",
+            "equipment": "Cable Machine",
+            "target_muscles": [
+              "Lats"
+            ],
+            "reps": [
+              12,
+              8,
+              6
+            ],
+            "setup_notes": [
+              "Atur katrol ke posisi tertinggi."
+            ],
+            "instructions": [
+              "Condongkan badan sedikit ke depan dan jaga lengan hampir lurus.",
+              "Tarik bar ke arah paha."
+            ],
+            "reference_url": "https://exrx.net/WeightExercises/LatissimusDorsi/CBStraightArmPulldown",
+            "image_path": "straight-arm-pulldown.webp",
+            "image_source": {
+              "author": "Everkinetic / Greg Priday",
+              "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0092",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          },
+          {
+            "name": "Dumbbell Shrugs",
+            "equipment": "Dumbbells",
+            "target_muscles": [
+              "Trapezius"
+            ],
+            "reps": [
+              12,
+              8,
+              6
+            ],
+            "setup_notes": [
+              "Berdiri tegak dan pegang dumbbell di sisi tubuh."
+            ],
+            "instructions": [
+              "Angkat bahu ke arah telinga.",
+              "Turunkan perlahan tanpa memutar bahu."
+            ],
+            "reference_url": "https://en.wikipedia.org/wiki/Shoulder_shrug",
+            "image_path": "dumbbell-shrugs.webp",
+            "image_source": {
+              "author": "Everkinetic / Greg Priday",
+              "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0005",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ez-bar-preacher-curl",
+        "order": 4,
+        "name": "EZ Bar Preacher Curl",
+        "equipment": "Preacher Curl Bench and EZ Bar",
+        "target_muscles": [
+          "Biceps"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Atur tinggi dudukan.",
+          "Sandarkan lengan atas pada bantalan.",
+          "Pegang EZ bar dengan telapak tangan menghadap ke atas."
+        ],
+        "instructions": [
+          "Angkat bar dengan menekuk siku.",
+          "Turunkan bar perlahan."
+        ],
+        "technique_notes": [
+          "Hindari mengunci siku secara paksa."
+        ],
+        "reference_url": "https://exrx.net/WeightExercises/Brachialis/BBPreacherCurl",
+        "image_path": "ez-bar-preacher-curl.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0239",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "dumbbell-hammer-curl",
+        "order": 5,
+        "name": "Dumbbell Hammer Curl",
+        "equipment": "Dumbbells",
+        "target_muscles": [
+          "Biceps",
+          "Brachialis",
+          "Forearms"
+        ],
+        "method": "Drop Set",
+        "sets": 3,
+        "suggested_weights": true,
+        "drop_set_stages": [
+          {
+            "weight_kg": 6,
+            "reps": "6–12"
+          },
+          {
+            "weight_kg": 4,
+            "reps": "6–12"
+          },
+          {
+            "weight_kg": 2,
+            "reps": "6–12"
+          }
+        ],
+        "setup_notes": [
+          "Berdiri tegak dan gunakan pegangan netral."
+        ],
+        "instructions": [
+          "Jaga siku di sisi tubuh.",
+          "Hindari mengayun badan."
+        ],
+        "technique_notes": [
+          "Lakukan ketiga tahap beban tanpa istirahat."
+        ],
+        "reference_url": "https://en.wikipedia.org/wiki/Hammer_curl",
+        "image_path": "dumbbell-hammer-curl.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0227",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    ]
+  },
+  "leg": {
+    "name": "Leg Day V1",
+    "target_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Glutes",
+      "Calves",
+      "Running Strength"
+    ],
+    "duration_minutes": 60,
+    "intro_sets": 2,
+    "notes": [
+      "Fokus latihan adalah menambah kekuatan tubuh bagian bawah dan mendukung performa lari.",
+      "Istirahat 120–180 detik untuk latihan compound dan 60–90 detik untuk latihan isolasi.",
+      "Intensitas awal RIR 2–3.",
+      "Tanpa AMRAP atau drop set."
+    ],
+    "exercises": [
+      {
+        "id": "45-degree-leg-press",
+        "order": 1,
+        "name": "45 Degree Leg Press",
+        "equipment": "45 Degree Leg Press Machine",
+        "target_muscles": [
+          "Quadriceps",
+          "Glutes"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Posisikan kaki selebar bahu di sekitar tengah pijakan.",
+          "Jaga punggung dan bokong menempel pada bantalan."
+        ],
+        "instructions": [
+          "Turunkan beban perlahan.",
+          "Dorong menggunakan seluruh telapak kaki."
+        ],
+        "technique_notes": [
+          "Hindari mengunci lutut secara paksa."
+        ],
+        "running_benefit": "Kekuatan dorong tubuh bagian bawah dan toleransi terhadap beban.",
+        "reference_url": "https://en.wikipedia.org/wiki/Leg_press",
+        "image_path": "45-degree-leg-press.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0127",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "dumbbell-romanian-deadlift",
+        "order": 2,
+        "name": "Dumbbell Romanian Deadlift",
+        "equipment": "Dumbbells",
+        "target_muscles": [
+          "Hamstrings",
+          "Glutes",
+          "Posterior Chain"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          10,
+          8
+        ],
+        "setup_notes": [
+          "Berdiri dengan kaki selebar pinggul dan lutut sedikit menekuk."
+        ],
+        "instructions": [
+          "Dorong pinggul ke belakang.",
+          "Jaga dumbbell tetap dekat dengan kaki.",
+          "Turunkan beban hingga terasa regangan hamstring yang terkontrol."
+        ],
+        "technique_notes": [
+          "Pertahankan posisi tulang belakang netral."
+        ],
+        "running_benefit": "Kekuatan posterior chain.",
+        "reference_url": "https://exrx.net/WeightExercises/OlympicLifts/DBRomanianDeadlift",
+        "image_path": "dumbbell-romanian-deadlift.webp",
+        "image_source": {
+          "author": "Bryl Lim (Workout Guide)",
+          "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/dumbbell-romanian-deadlift",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "leg-extension",
+        "order": 3,
+        "name": "Leg Extension",
+        "equipment": "Leg Extension Machine",
+        "target_muscles": [
+          "Quadriceps"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          8,
+          6
+        ],
+        "setup_notes": [
+          "Sejajarkan lutut dengan poros mesin.",
+          "Letakkan bantalan di atas pergelangan kaki.",
+          "Jaga punggung menempel pada sandaran."
+        ],
+        "instructions": [
+          "Luruskan lutut dengan gerakan terkontrol.",
+          "Turunkan beban perlahan."
+        ],
+        "running_benefit": "Kekuatan quadriceps dan kontrol lutut.",
+        "reference_url": "https://en.wikipedia.org/wiki/Leg_extension",
+        "image_path": "leg-extension.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0142",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "prone-leg-curl",
+        "order": 4,
+        "name": "Prone Leg Curl",
+        "equipment": "Lying Leg Curl Machine",
+        "target_muscles": [
+          "Hamstrings"
+        ],
+        "method": "Ascending Pyramid",
+        "sets": 3,
+        "reps": [
+          12,
+          10,
+          8
+        ],
+        "setup_notes": [
+          "Berbaring telungkup di mesin.",
+          "Atur bantalan rol tepat di atas tumit."
+        ],
+        "instructions": [
+          "Tekuk lutut untuk menarik tumit ke arah bokong.",
+          "Turunkan beban perlahan."
+        ],
+        "technique_notes": [
+          "Jaga pinggul menempel pada bantalan."
+        ],
+        "running_benefit": "Kekuatan hamstring dan kontrol ayunan kaki.",
+        "reference_url": "https://en.wikipedia.org/wiki/Leg_curl",
+        "image_path": "prone-leg-curl.webp",
+        "image_source": {
+          "author": "Everkinetic / Greg Priday",
+          "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0117",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "dumbbell-split-squat",
+        "order": 5,
+        "name": "Dumbbell Split Squat",
+        "equipment": "Dumbbells",
+        "target_muscles": [
+          "Quadriceps",
+          "Glutes",
+          "Hip Stabilizers"
+        ],
+        "method": "Unilateral Training",
+        "sets": 2,
+        "reps": 10,
+        "per_leg": true,
+        "setup_notes": [
+          "Ambil posisi satu kaki di depan dan satu di belakang tanpa melangkah saat mengulang.",
+          "Pegang dumbbell di sisi tubuh."
+        ],
+        "instructions": [
+          "Turunkan lutut belakang ke arah lantai.",
+          "Jaga keseimbangan.",
+          "Dorong ke atas melalui telapak kaki depan."
+        ],
+        "technique_notes": [
+          "Selesaikan kedua kaki sebelum mencentang set."
+        ],
+        "running_benefit": "Kekuatan dan stabilitas satu kaki.",
+        "reference_url": "https://exrx.net/WeightExercises/Quadriceps/DBSplitSquat",
+        "image_path": "dumbbell-split-squat.webp",
+        "image_source": {
+          "author": "Bryl Lim (Workout Guide)",
+          "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/split-squat",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "id": "calf-raise-superset",
+        "order": 6,
+        "name": "Calf Raise Superset",
+        "method": "Superset",
+        "sets": 3,
+        "running_benefit": "Kekuatan betis dan fungsi pergelangan kaki.",
+        "sub_exercises": [
+          {
+            "name": "Standing Calf Raise",
+            "equipment": "Dumbbells",
+            "target_muscles": [
+              "Gastrocnemius"
+            ],
+            "reps": "12–15",
+            "setup_notes": [
+              "Jaga lutut hampir lurus."
+            ],
+            "instructions": [
+              "Angkat tumit perlahan, lalu turunkan secara terkontrol."
+            ],
+            "reference_url": "https://en.wikipedia.org/wiki/Calf_raises#Standing",
+            "image_path": "standing-calf-raise.webp",
+            "image_source": {
+              "author": "Bryl Lim (Workout Guide)",
+              "url": "https://github.com/bryllim/workout-guide/tree/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/calf-raise",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "image_note": "Gambar memperlihatkan posisi tanpa beban. Gunakan dumbbell sesuai program."
+          },
+          {
+            "name": "Seated Calf Raise",
+            "equipment": "Bench and Dumbbells",
+            "target_muscles": [
+              "Soleus"
+            ],
+            "reps": "12–15",
+            "setup_notes": [
+              "Duduk dengan lutut menekuk kira-kira 90 derajat.",
+              "Letakkan dumbbell dengan stabil di paha dekat lutut."
+            ],
+            "instructions": [
+              "Angkat dan turunkan tumit perlahan."
+            ],
+            "reference_url": "https://en.wikipedia.org/wiki/Calf_raises#Seated",
+            "image_path": "seated-calf-raise.webp",
+            "image_source": {
+              "author": "Everkinetic / Greg Priday",
+              "url": "https://github.com/everkinetic/data/tree/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/exercises/0276",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "image_note": "Gambar memperlihatkan gerakan satu kaki. Untuk set ini, ikuti panduan seated calf raise di atas."
+          }
+        ]
+      }
+    ]
+  }
+}
